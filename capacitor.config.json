@@ -1,0 +1,6 @@
+{
+  "appId": "com.haptics.toastlab",
+  "appName": "HapticsToastLab",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
